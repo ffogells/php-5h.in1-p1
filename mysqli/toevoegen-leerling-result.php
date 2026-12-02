@@ -26,5 +26,6 @@
     echo $boodschap;
     mysqli_close($connectie);
 ?>
+<!-- nigga nigga nigga -->
 </body>
 </html>
