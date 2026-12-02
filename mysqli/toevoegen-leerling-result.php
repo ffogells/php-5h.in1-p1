@@ -17,15 +17,14 @@
     ?>
 </head>
 <body>
-<?php
-    if (!$resultaat = mysqli_query($connectie,$query)) {
-        $boodschap = " Query \"$query\" is mislukt! ";
-    } else {
-        $boodschap = "<a>Leerling ".$voornaam." ".$achternaam." is toegevoegd aan de database.</a><br>\n<a href=\"toevoegen-leerling.php\">Nog een leerling toevoegen</a><br>\n<a href=\"lezen-leerlingen.php\">Overzicht</a>";
-    }
-    echo $boodschap;
-    mysqli_close($connectie);
-?>
-<!-- nigga nigga nigga -->
+    <?php
+        if (!$resultaat = mysqli_query($connectie,$query)) {
+            $boodschap = " Query \"$query\" is mislukt! ";
+        } else {
+            $boodschap = "<a>Leerling ".$voornaam." ".$achternaam." is toegevoegd aan de database.</a><br>\n<a href=\"toevoegen-leerling.php\">Nog een leerling toevoegen</a><br>\n<a href=\"lezen-leerlingen.php\">Overzicht</a>";
+        }
+        echo $boodschap;
+        mysqli_close($connectie);
+    ?>
 </body>
 </html>

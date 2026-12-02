@@ -25,7 +25,7 @@
     <?php
         if (!$resultaat = mysqli_query($connectie,$query)) {
             $boodschap .= " query \"$query\" is mislukt! "
-        } else {
+        } else {// niet af
             echo $voornaam." ".$achternaam." is aangepast in de database.<br>\n
             <a href=\"toevoegen-leerling.php\">Een nieuwe leerling toevoegen</a><br>\n
         }
