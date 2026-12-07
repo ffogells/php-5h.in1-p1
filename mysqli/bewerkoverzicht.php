@@ -17,7 +17,7 @@
 <body>
     <?php
         while ($rij = mysqli_fetch_assoc($resultaat)) {
-            echo $rij["voornaam"]." ".$rij["achternaam"]." => <a href=\"bewerkformulier.php?id=".$rij["id"]."\">bewerk</a><br>\n"; 
+            echo $rij["voornaam"]." ".$rij["achternaam"]." => <a href=\"bewerkformulier.php?id=".$rij["id"]."\">bewerk</a> | <a href=\"verwijderbevestiging.php?id=".$rij["id"]."\">verwijder</a><br>\n";
         }
         mysqli_close($connectie);
     ?>
