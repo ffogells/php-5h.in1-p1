@@ -5,7 +5,7 @@
     <title>Voeg een leerling toe</title>
 </head>
 <body>
-    <form method="post" action="Opdracht-10.php">
+    <form method="post" action="toevoegen-leerling-result.php">
         <p>Voornaam: <input type="text" size="20" name="voornaam"></p>
         <p>Achternaam: <input type="text" size="20" name="achternaam"></p>
         <p>Geslacht: 
