@@ -22,6 +22,17 @@
     ?>
 </head>
 <body>
-    
+    <h2>Bevestiging verwijdering leerling</h2>
+    <?php
+        echo $voornaam." ".$achternaam."<br>\n";
+        echo "profiel: ".$profiel." wordt verwijderd<br>\n";
+    ?>
+    <form method="post" action="verwijderleerling.php">
+        <input type="hidden" name="id" value="<?php echo $id; ?>">
+        <input type="hidden" name="bevestiging" value="1">
+        <p><input type="submit" value="verwijder"></p>
+    </form>
+    <a href="bewerkoverzicht.php">ga terug</a>
+    <?php mysqli_close($connectie); ?>
 </body>
 </html>
