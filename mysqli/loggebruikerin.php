@@ -1,3 +1,4 @@
+<?php include("credentials.php"); include("databaseConnectie.php"); include("../php/functions.php") ?>
 <?php
     session_start();
     $_SESSION["naam"] = $_POST["gebruikersnaam"];
@@ -11,7 +12,8 @@
 </head>
 <body>
     <?php
-        echo ""
+        echo "<h2>Welkom ".$_SESSION["naam"]."<h2>\n";
+        echo "<p>Je hebt het volgende wachtwoord: ".$_SESSION["$wachtwoord"]."<p>\n";
     ?>
 </body>
 </html>
