@@ -13,7 +13,7 @@
 <body>
     <?php
         echo "<h2>Welkom ".$_SESSION["naam"]."<h2>\n";
-        echo "<p>Je hebt het volgende wachtwoord: ".$_SESSION["$wachtwoord"]."<p>\n";
+        echo "<p>Je hebt het volgende wachtwoord: ".$_SESSION["wachtwoord"]."<p>\n";
     ?>
 </body>
 </html>
